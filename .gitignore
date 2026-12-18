@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Assignment datasets
+A3/data/
+
+# Generated predictions
+A3/outputs/
+
+# Generated files
+*.wav
