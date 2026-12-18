@@ -127,8 +127,8 @@ The results demonstrated how ensemble methods can reduce variance and improve ge
 ├── requirements.txt
 ├── .gitignore
 ├── A3/
-│   ├── 2024090_q1.ipynb
-│   └── 2024090_q2.ipynb
+│   ├── q1_speaker_digit_svm.ipynb
+│   └── q2_traffic_prediction.ipynb
 └── figures/
 ```
 
