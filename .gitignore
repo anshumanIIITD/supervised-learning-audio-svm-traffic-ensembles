@@ -10,8 +10,9 @@ venv/
 # Assignment datasets
 A3/data/
 
-# Generated predictions
+# Generated prediction files
 A3/outputs/
 
-# Generated files
-*.wav
+# System files
+.DS_Store
+Thumbs.db
